@@ -1,0 +1,24 @@
+{
+  "name": "tasksummarizer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/inference": "^4.13.7",
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "googleapis": "^170.0.0",
+    "gpt4all": "^4.0.0",
+    "lucide-react": "^0.562.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^6.16.0"
+  }
+}
